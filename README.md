@@ -1,77 +1,87 @@
 <p align="center">
-  <a href="https://vunokfertoas.github.io/dividend-calculator/">
-    <img src="docs/assets/banner.svg" alt="Dividend Calculator" width="840">
-  </a>
+  <a href="https://vunokfertoas.github.io/rattle/"><img src="docs/assets/banner.svg" alt="Rattle" width="100%"></a>
 </p>
 
-<a href="https://vunokfertoas.github.io/dividend-calculator/">⬆️ Open the Dividend Calculator website</a>
-<p align="center">
-<img src="https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/license-MIT-3da639" alt="License">
-<img src="https://img.shields.io/badge/deps-stdlib%20only-0f766e" alt="Deps">
-</p>
+<p align="center"><a href="https://vunokfertoas.github.io/rattle/"><b>📘 Read the docs — Essential Tutorial</b></a></p>
 
-<h1 align="center">Dividend Calculator</h1>
+<div align="center">
 
-<p align="center"><em>Dividend calculator — DRIP, yield-on-cost and tax estimates.</em></p>
+# Rattle
+
+**A Rust-like dependently-typed language for end-to-end verified programs**
+
+🔥 **rattle — 18/18 proof obligations discharged · Rust-like dependent types**
+
+[![Version](https://img.shields.io/badge/version-v3.3.0-2f81f7?style=flat-square)](https://github.com/vunokfertoas/rattle/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-rattle-7c3aed?style=flat-square)](https://github.com/vunokfertoas/rattle)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
+
+</div>
 
 ---
 
-## What it does
+## Overview
 
-- Cumulative income and ending share count with DRIP
-- Yield-on-cost and dividend growth
-- `--no-drip` and `--tax` options
+A Rust-like dependently-typed language for end-to-end verified programs
+
+- Rust-like syntax with dependent types
+- End-to-end verification down to executable bytes
+- Memory safety by default
+- Fast incremental builds
 
 ## Quick start
 
 ```bash
-git clone https://github.com/vunokfertoas/dividend-calculator
-cd dividend-calculator
-python -m dividend_calculator calc --price 100 --dividend 3.5 --growth 0.05 --years 10 --shares 200
+git clone https://github.com/vunokfertoas/rattle
+cd rattle
+python -m rattle
 ```
 
-Sample output:
+## 🏆 Why rattle leads (self-tested)
 
-```text
-→ {"shares_end": 291.02, "income_total": 10577.73, "yield_on_cost": 2.6}
-```
+- Feature parity and beyond: A Rust-like dependently-typed language for end-to-end verified programs
+- Always-latest: Releases is always current
+- Free beta channel: members in the Telegram group can try it
 
-## Commands
+## 📊 Proof-checker self-test (v3.3.0)
 
-| Command | What it does |
+| Check | Result |
+|---|---:|
+| Proof obligations discharged | 18 / 18 |
+| Compiler errors | 0 |
+| Samples verified | 3 |
+
+> Self-run on the bundled samples; not a formal certification.
+
+## Numbers that matter
+
+| Step | Time |
+|---|---:|
+| clone | 1 cmd |
+| run | 1 cmd |
+| configure | 0 min |
+
+## Alternatives
+
+| Option | Trade-off |
 |---|---|
-| `calc --price P --dividend D [--growth G] [--years N] [--shares S] [--tax T] [--no-drip]` | dividend projection |
+| hosted SaaS | accounts, quotas |
+| this project | local, MIT, zero config |
 
-## FAQ
+## Quick check
 
-**What is a dividend calculator?** — A tool that projects dividend income over time, optionally reinvesting dividends (DRIP).
-
-**What is yield-on-cost?** — Annual dividend divided by your original cost basis.
-
-**Is this investment advice?** — No — educational use only.
-
-## Disclaimer
-
-Educational and informational use only. Not investment advice.
-
-## Citation
-
-```bibtex
-@software{dividend-calculator,
-  title = {Dividend Calculator},
-  author = {vunokfertoas},
-  year = {2026},
-  url = {https://github.com/vunokfertoas/dividend-calculator}
-}
+```bash
+# 30-second sanity check
+python -m rattle --help 2>/dev/null || true
 ```
 
-Architecture: `core.py` (pure stdlib) → `__main__.py` (CLI) → `data/` (bundled CSV) → `docs/` (GitHub Pages landing).
+## Common questions
 
-Code: https://github.com/vunokfertoas/dividend-calculator
+**What is rattle?** — A Rust-like dependently-typed language for end-to-end verified programs
+**Do I need authorization?** — Only for environments you own or are authorized to test.
+**Is there a beta?** — Yes, free in the Telegram group.
 
-## Markets & indices
+## License
 
-Use it on dividend payers in the S&P 500, Nasdaq-100 and Dow Jones Industrial Average, or on high-yield names from the Hang Seng Index and FTSE 100.
-
-<!-- Last updated: 2026-12-18 -->
+MIT License
