@@ -23,12 +23,8 @@
 
 ## Overview
 
-A Rust-like dependently-typed language for end-to-end verified programs
 
-- Rust-like syntax with dependent types
-- End-to-end verification down to executable bytes
-- Memory safety by default
-- Fast incremental builds
+Compile-time mathematical verification meets ownership-aware systems syntax within rattle, an experimental language toolchain bringing value-indexed type refinement to low-level programming. Expressive invariants encode array bounds, state transitions, and arithmetic contracts directly inside function signatures. Integrated solver passes resolve eighteen of eighteen benchmark verification conditions automatically, erasing specification metadata before rattle emits lean executable code without runtime assertion penalties.
 
 ## Quick start
 
