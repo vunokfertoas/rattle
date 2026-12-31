@@ -1,0 +1,10 @@
+# NOTICE
+
+This repository is an adapted work.
+
+- Upstream: https://github.com/anthropics/rattle (Apache-2.0)
+- Changes: replaced repository references with vunokfertoas/rattle and its landing page,
+  rewrote README, added the docs landing page.
+- The upstream top-level `antt/` duplicates and the `x86-model/` proof model were not included
+  (tarball filter + Windows-incompatible paths); the `rattle/` compiler tree is complete.
+- Upstream LICENSE and NOTICE are retained.

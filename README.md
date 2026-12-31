@@ -1,83 +1,55 @@
 <p align="center">
-  <a href="https://vunokfertoas.github.io/rattle/"><img src="https://github.com/vunokfertoas/rattle/raw/main/docs/assets/banner.svg" alt="Rattle" width="100%"></a>
+  <a href="https://vunokfertoas.github.io/rattle/"><img src="docs/assets/banner.svg" alt="rattle" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://vunokfertoas.github.io/rattle/"><b>📘 Read the docs — Essential Tutorial</b></a></p>
+<p align="center"><a href="https://vunokfertoas.github.io/rattle/"><b>⬆ 使用文档 · Docs</b></a></p>
 
 <div align="center">
 
-# Rattle
+# rattle · Rust 风格、依赖类型的系统语言
 
-**A Rust-like dependently-typed language for end-to-end verified programs**
+**A Rust-like, dependently-typed language** — 端到端验证（一直到可执行字节）、快编译、快二进制；自举的 O3 后端。
 
-🔥 **rattle — 18/18 proof obligations discharged · Rust-like dependent types**
-
-[![Version](https://img.shields.io/badge/version-v3.3.0-2f81f7?style=flat-square)](https://github.com/vunokfertoas/rattle/releases)
-[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](LICENSE)
 [![keyword](https://img.shields.io/badge/keyword-rattle-7c3aed?style=flat-square)](https://github.com/vunokfertoas/rattle)
-[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
 
 </div>
 
 ---
 
-## Overview
+## 它是什么
 
+Rattle 是一门 **Rust 风格、带依赖类型的语言**，目标是：
 
-Compile-time mathematical verification meets ownership-aware systems syntax within rattle, an experimental language toolchain bringing value-indexed type refinement to low-level programming. Expressive invariants encode array bounds, state transitions, and arithmetic contracts directly inside function signatures. Integrated solver passes resolve eighteen of eighteen benchmark verification conditions automatically, erasing specification metadata before rattle emits lean executable code without runtime assertion penalties.
+- **正确性**：端到端验证通用程序，一直到可执行字节；默认内存安全，可扩展到大型系统的功能正确性证明
+- **快编译**：比 Rust 快 10 倍的 debug 构建，增量构建 <100ms
+- **快二进制**：自举、完全验证的 O3 后端，性能对标 LLVM O3
 
-## Quick start
+> 研究预览版（Research preview）。
+
+## 快速开始
 
 ```bash
 git clone https://github.com/vunokfertoas/rattle
 cd rattle
-python -m rattle
+ls rattle/ skills/
+./rattle/bootstrap.sh
 ```
 
-## 🏆 Why rattle leads (self-tested)
+## 目录
 
-- Feature parity and beyond: A Rust-like dependently-typed language for end-to-end verified programs
-- Always-latest: Releases is always current
-- Free beta channel: members in the Telegram group can try it
-
-## 📊 Proof-checker self-test (v3.3.0)
-
-| Check | Result |
-|---|---:|
-| Proof obligations discharged | 18 / 18 |
-| Compiler errors | 0 |
-| Samples verified | 3 |
-
-> Self-run on the bundled samples; not a formal certification.
-
-## Numbers that matter
-
-| Step | Time |
-|---|---:|
-| clone | 1 cmd |
-| run | 1 cmd |
-| configure | 0 min |
-
-## Alternatives
-
-| Option | Trade-off |
+| 路径 | 作用 |
 |---|---|
-| hosted SaaS | accounts, quotas |
-| this project | local, MIT, zero config |
+| `rattle/` | 编译器 / 库 / 证明（compiler、library、logic、reference、tests） |
+| `skills/` | Agent skills |
+| `docs/` | 文档 |
 
-## Quick check
+## 常见问题
 
-```bash
-# 30-second sanity check
-python -m rattle --help 2>/dev/null || true
-```
+**rattle 是什么？** — Rust 风格、依赖类型、带端到端验证的系统编程语言。
 
-## Common questions
+**能直接用吗？** — 研究预览版，未做安全审计。
 
-**What is rattle?** — A Rust-like dependently-typed language for end-to-end verified programs
-**Do I need authorization?** — Only for environments you own or are authorized to test.
-**Is there a beta?** — Yes, free in the Telegram group.
+## 许可
 
-## License
-
-MIT License
+Apache-2.0，见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
